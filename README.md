@@ -37,7 +37,7 @@ These are the **13 designated Core repositories** under the personal GitHub acco
 
 ### Core 13 project details
 
-### DeHTML Studio
+#### DeHTML Studio
 
 **A browser-based toolkit for working with HTML and related web code.**
 
@@ -66,7 +66,7 @@ DeHTML brings common markup and text tasks into one React application, with sepa
 
 **Explore:** [Live application](https://aaqibhafeezkhan.github.io/DeHTML/) · [Source code](https://github.com/Aaqibhafeezkhan/DeHTML)
 
-### DeenTime
+#### DeenTime
 
 **A local-first Islamic PWA for prayer times and everyday worship utilities.**
 
@@ -101,28 +101,28 @@ DeenTime brings prayer-time calculations and everyday Islamic utilities into an 
 
 **Explore:** [Live application](https://aaqibhafeezkhan.github.io/DeenTime/) · [Testing guide](https://github.com/Aaqibhafeezkhan/DeenTime/blob/main/TESTING.md) · [Source code](https://github.com/Aaqibhafeezkhan/DeenTime)
 
-### NoCodeComments
+#### NoCodeComments
 A browser-first source-code comment remover. Its lexical scanner protects comment-like text inside supported strings, template literals and regular expressions, preserves line breaks in removed multiline comments, and supports local-file processing without uploading source code.
 
 **Stack:** JavaScript, HTML, CSS, Node.js test runner.
 
 [Source](https://github.com/Aaqibhafeezkhan/NoCodeComments) · [Live app](https://aaqibhafeezkhan.github.io/NoCodeComments/)
 
-### OpenNewsGrid
+#### OpenNewsGrid
 A global news aggregation application combining RSS feeds, NewsAPI and GNews integrations. It includes regional browsing, category pages, full-text search, filters, duplicate-story handling, and responsive article views.
 
 **Stack:** Next.js 15, TypeScript, Tailwind CSS, RSS and news APIs.
 
 [Source](https://github.com/Aaqibhafeezkhan/OpenNewsGrid) · [Live app](https://open-news-grid.vercel.app/)
 
-### Polyglot Utilities Toolkit
+#### Polyglot Utilities Toolkit
 A capability-first collection of small reusable utilities with language-specific implementations. It groups common collection, string, number, date and validation helpers, and includes a cross-language test matrix rather than assuming every utility exists in every language.
 
 **Stack:** TypeScript, JavaScript, Python, C++, Java, Go, Rust, C#, Kotlin.
 
 [Source](https://github.com/Aaqibhafeezkhan/polyglot-utilities-toolkit)
 
-### Books API
+#### Books API
 
 **A Spring Boot service for book discovery through the Open Library API.**
 
@@ -148,28 +148,28 @@ Books API provides a focused REST interface over Open Library search. It support
 
 **Explore:** [README and API examples](https://github.com/Aaqibhafeezkhan/Books-API#readme) · [Source code](https://github.com/Aaqibhafeezkhan/Books-API)
 
-### CSS Animation Studio
+#### CSS Animation Studio
 A progressive web app for browsing a curated animation library and building custom CSS keyframes. It includes search and filters, animation previews, a visual builder, side-by-side comparisons, favorites, playlists, CSS import/export and offline-capable installation.
 
 **Stack:** React, JavaScript, CSS, Vite, PWA.
 
 [Source](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio)
 
-### Form Components Builder
+#### Form Components Builder
 A browser-based drag-and-drop form designer. It provides a component palette, canvas reordering, field properties, validation rules, conditional visibility, multi-step forms, themes, preview mode, templates, and exports to JSON Schema, standalone HTML and React JSX.
 
 **Stack:** HTML5, CSS3, JavaScript.
 
 [Source](https://github.com/Aaqibhafeezkhan/Form-Components-Builder) · [Live app](https://aaqibhafeezkhan.github.io/Form-Components-Builder/)
 
-### AI Benchmark
+#### AI Benchmark
 A Next.js workspace for side-by-side LLM comparison. It supports mock runs for offline UI experimentation, provider-backed responses where credentials are supplied, streamed output, manual scoring, runnable prompt cases, and a LiveBench leaderboard view. The repository distinguishes exploratory comparisons from versioned benchmark records and does not claim that live-provider results are scientifically reproducible.
 
 **Stack:** Next.js, TypeScript, React.
 
 [Source](https://github.com/Aaqibhafeezkhan/AI-Benchmark) · [Live app](https://aaqib-hafeez-khan-in.github.io/AI-Benchmark/)
 
-### CMS Microfrontend Platform
+#### CMS Microfrontend Platform
 
 **A multi-framework CMS composed from independently developed frontend applications.**
 
@@ -207,14 +207,14 @@ The platform demonstrates how applications built with different frontend framewo
 
 **Explore:** [Architecture and setup guide](https://github.com/Aaqibhafeezkhan/CMS-Microfrontend#readme) · [Source code](https://github.com/Aaqibhafeezkhan/CMS-Microfrontend)
 
-### GameVault
+#### GameVault
 A browser arcade that brings together more than 50 playable arcade, puzzle, card, word, reflex and strategy games. Game components are loaded within a shared React interface, with browser storage used for supported high scores and saved state.
 
 **Stack:** React, JavaScript, Vite, Styled Components.
 
 [Source](https://github.com/Aaqibhafeezkhan/GameVault) · [Live app](https://arcadegame-vault.vercel.app/)
 
-### pedant
+#### pedant
 
 A zero-runtime-dependency CLI and TypeScript library that lints AI-agent instruction files and prompts. It detects unfinished placeholders, contradictory or vague directions, structural problems and accidental secrets in Markdown instructions. It includes a rule registry, CLI, embeddable TypeScript library and contributor tooling.
 
@@ -224,7 +224,7 @@ A zero-runtime-dependency CLI and TypeScript library that lints AI-agent instruc
 
 [Source](https://github.com/Aaqibhafeezkhan/pedant)
 
-### skillself
+#### skillself
 
 A collection of 16 practical agent skills for software engineering, covering code review, API design, security, scaffolding, testing, DevOps and incident response. Each skill follows the open Agent Skills folder format and includes activation tests, realistic example input and exact example output, plus specialist references or deterministic scripts where needed. The repository provides installers for OpenAI Codex and Claude Code.
 
@@ -267,7 +267,7 @@ These projects are also under `Aaqibhafeezkhan`, but they are **not part of the 
 
 ### AI, data and civic technology
 
-### Incident Copilot Dashboard
+#### Incident Copilot Dashboard
 An incident-operations workspace with a searchable incident queue, service-impact context, timelines, runbook retrieval and an AI-assisted investigation flow. It produces structured summaries, root-cause hypotheses, confidence estimates, prioritized actions, supporting evidence and missing-information prompts. An OpenAI-compatible provider can power analysis, with a deterministic fallback when no key is configured.
 
 **Scope:** This is a demonstration MVP using sample incident and runbook data. Status-change requests are not persisted, no production incident systems are connected, and the copilot recommends actions rather than executing remediation. Authentication, authorization, durable storage, tenant isolation, audit logging and production integrations remain outside the current demo scope.
@@ -276,7 +276,7 @@ An incident-operations workspace with a searchable incident queue, service-impac
 
 [Source](https://github.com/Aaqibhafeezkhan/Incident-Copilot-Dashboard)
 
-### Indian Parliament Explorer
+#### Indian Parliament Explorer
 
 **A civic-data explorer for representation across the Lok Sabha and Rajya Sabha.**
 
@@ -314,14 +314,14 @@ Indian Parliament Explorer turns published parliamentary member datasets into a 
 
 **Explore:** [Live application](https://aaqibhafeezkhan.github.io/IndianParliamentInfographic/) · [Sources](https://github.com/Aaqibhafeezkhan/IndianParliamentInfographic/blob/main/SOURCES.md) · [Source code](https://github.com/Aaqibhafeezkhan/IndianParliamentInfographic)
 
-### India Civic Pulse
+#### India Civic Pulse
 A map-first civic information reader that connects public-interest updates to source records, publication dates and carefully caveated geography. Its ingestion pipeline works with official RBI and SEBI RSS feeds, while the browser interface provides a searchable story feed, topic filters and a Leaflet map. Publisher records are not presented as independently fact-checked reporting.
 
 **Stack:** Python, JavaScript, Leaflet, RSS, JSON.
 
 [Source](https://github.com/Aaqibhafeezkhan/India-Civic-Pulse)
 
-### Pollinations AI Chat Platform
+#### Pollinations AI Chat Platform
 A Streamlit chatbot with model selection, streaming responses, document-based retrieval, conversation management, prompt personas, exports and analytics. Its local data layer uses SQLite and ChromaDB for conversation and retrieval state.
 
 **Stack:** Python, Streamlit, SQLite, ChromaDB.
@@ -330,42 +330,42 @@ A Streamlit chatbot with model selection, streaming responses, document-based re
 
 ### Developer tools and productivity
 
-### i18n Missing Translations Detector
+#### i18n Missing Translations Detector
 A zero-configuration CLI that scans language JSON files for translation values that remain identical to the base language. It supports configurable language lists, whitelists, structured reports and a non-zero exit code suitable for CI checks.
 
 **Stack:** TypeScript, Node.js.
 
 [Source](https://github.com/Aaqibhafeezkhan/i18n-Translations-missing-script) · [Live demo](https://aaqibhafeezkhan.github.io/i18n-Translations-missing-script/)
 
-### Evergreen Countdown
+#### Evergreen Countdown
 A reusable countdown system for profile READMEs and standalone pages. A shared countdown engine handles target parsing and IANA timezones, while a serverless endpoint generates an embeddable SVG and the static frontend provides a themed countdown page.
 
 **Stack:** JavaScript, SVG, Vercel serverless functions.
 
 [Source](https://github.com/Aaqibhafeezkhan/Evergreen-Countdown) · [Countdown API](https://evergreen-countdown.vercel.app/api/countdown)
 
-### Clipper
+#### Clipper
 A focused, client-side image utility for adding a white border or removing a border by cropping. Users can select or drop an image, adjust the percentage, preview the result and download a PNG. Image processing uses browser canvas APIs without a server-side processing service.
 
 **Stack:** HTML, CSS, JavaScript, File API, Canvas.
 
 [Source](https://github.com/Aaqibhafeezkhan/Clipper)
 
-### Image Picker
+#### Image Picker
 An Android image-picker library for selecting an image from the camera or gallery, with image cropping, compression and EXIF-based rotation handling. The repository documents JitPack integration and callback-based result handling.
 
 **Stack:** Java, Android SDK, Gradle.
 
 [Source](https://github.com/Aaqibhafeezkhan/Image-picker)
 
-### Privacy Permitter
+#### Privacy Permitter
 A Chrome extension that lists installed extensions and scores their declared permissions and host access using a deterministic heuristic. It groups results into risk bands and supports search and filtering. The score is an awareness aid, not a definitive security verdict or a source-code/runtime audit.
 
 **Stack:** JavaScript, Chrome Extensions APIs.
 
 [Source](https://github.com/Aaqibhafeezkhan/Privacy-Permitter)
 
-### ForkSync
+#### ForkSync
 A GitHub fork-maintenance utility that discovers repositories across configured personal and organization scopes and synchronizes eligible default branches with their upstreams. It processes repositories independently with bounded concurrency, reports conflicts and unavailable upstreams separately, and maintains a single manual-attention issue as the queue changes.
 
 **Safety behavior:** ForkSync does not force-push, delete branches, resolve conflicts automatically, change repository settings or log access tokens. A dry run is available before live synchronization.
@@ -374,7 +374,7 @@ A GitHub fork-maintenance utility that discovers repositories across configured 
 
 [Source](https://github.com/Aaqibhafeezkhan/ForkSync)
 
-### Script Scheduler
+#### Script Scheduler
 A script scheduling application with a browser UI and backend execution service. It supports shell and batch-script uploads, recurring schedules, execution history, status filtering, cancellation and persistent schedule data.
 
 **Stack:** Node.js, React, SQLite, JavaScript.
@@ -383,7 +383,7 @@ A script scheduling application with a browser UI and backend execution service.
 
 ### Applications and interactive experiences
 
-### Anti-Doomscroll Journal
+#### Anti-Doomscroll Journal
 
 **A React Native digital-wellbeing application built around screen-time awareness and guided reflection.**
 
@@ -414,56 +414,56 @@ Anti-Doomscroll Journal combines native screen-time monitoring with a structured
 
 **Explore:** [Project overview and setup](https://github.com/Aaqibhafeezkhan/Anti-Doomscroll-SDK#readme) · [Source code](https://github.com/Aaqibhafeezkhan/Anti-Doomscroll-SDK)
 
-### Tactical XI - World Cup
+#### Tactical XI - World Cup
 A football tactics sandbox and historical men's World Cup explorer. It combines lineup construction, formations, player roles and tactical controls with a historical tournament archive. The application keeps recorded historical facts, reconstructed tactical metadata and hypothetical simulation output distinct; its app-generated ratings are not official FIFA ratings.
 
 **Stack:** TypeScript, JavaScript, browser-based data visualization.
 
 [Source](https://github.com/Aaqibhafeezkhan/Tactical-XI-World-Cup) · [Live app](https://aaqibhafeezkhan.github.io/Tactical-XI-World-Cup/)
 
-### MicrobloggingApp
+#### MicrobloggingApp
 A full-stack microblogging platform with short posts, image uploads, timeline filtering, post management and real-time updates. The solution separates API, core services, data access, frontend and test projects.
 
 **Stack:** C#, ASP.NET Core 8, Razor Pages, SQL Server, Entity Framework Core, Azure Blob Storage, SignalR, Hangfire.
 
 [Source](https://github.com/Aaqibhafeezkhan/MicrobloggingApp)
 
-### CoreQA
+#### CoreQA
 A dependency-light Q&A forum with registration, authentication, questions, replies, tags, search, pagination, Markdown rendering, voting, moderation and administrator workflows. It supports SQLite for local development and MySQL/MariaDB for deployment.
 
 **Stack:** PHP 8.2+, PDO, SQLite, MySQL/MariaDB.
 
 [Source](https://github.com/Aaqibhafeezkhan/CoreQA)
 
-### SecureAuth
+#### SecureAuth
 An Android TOTP authenticator that generates six-digit RFC 6238-compatible codes locally. Secrets are encrypted at rest with AES-GCM using a key held by Android Keystore; the project includes local unit tests and explicit account deletion behavior.
 
 **Stack:** Java, Android, Gradle, Android Keystore.
 
 [Source](https://github.com/Aaqibhafeezkhan/SecureAuth)
 
-### Invisibility Cloak
+#### Invisibility Cloak
 A browser-based computer-vision demo that captures a clean background and replaces pixels matching a selected cloak color in a live camera feed. It includes background calibration, HSV range controls, mask smoothing and PNG snapshot export.
 
 **Stack:** Python, Streamlit, OpenCV, NumPy, WebRTC.
 
 [Source](https://github.com/Aaqibhafeezkhan/invisibility-cloak)
 
-### MyTechAccounts
+#### MyTechAccounts
 A personal developer hub for finding coding, learning, data and freelance profiles. It provides search, filtering, quick external links, theme switching and persistent pinned profiles.
 
 **Stack:** HTML, CSS, JavaScript, browser local storage.
 
 [Source](https://github.com/Aaqibhafeezkhan/MyTechAccounts) · [Live app](https://aaqibhafeezkhan.github.io/MyTechAccounts/)
 
-### Simple Resume Builder
+#### Simple Resume Builder
 A browser-only resume editor with drag-and-drop section ordering, inline editing, multiple templates, theme and typography controls, local auto-save, session restore and PDF output through the browser print dialog.
 
 **Stack:** HTML, CSS, JavaScript, localStorage.
 
 [Source](https://github.com/Aaqibhafeezkhan/SimpleResumeBuilder) · [Live app](https://aaqib-hafeez-khan-in.github.io/SimpleResumeBuilder/)
 
-### Curriculum Vitae Forge
+#### Curriculum Vitae Forge
 A framework-free resume builder with drag-and-drop sections, inline editing, multiple templates, undo/redo, JSON import/export, style controls, auto-save and PDF export.
 
 **Stack:** HTML5, CSS, JavaScript, html2pdf.js, localStorage.
@@ -472,7 +472,7 @@ A framework-free resume builder with drag-and-drop sections, inline editing, mul
 
 ### Security and operations
 
-### LogPulse
+#### LogPulse
 A Java and Spring Boot security-log analysis tool for identifying suspicious authentication patterns. It processes uploaded XML, LOG, TXT, JSON, CSV and sample files, looking for repeated failed logins, failed-then-successful authentication sequences, logins at unusual hours, account creation events and users authenticating from multiple IP addresses. Results can be explored in a dashboard and exported to CSV.
 
 **Data lifecycle:** The current implementation uses an in-memory H2 database, so stored analysis data is reset when the application restarts. It is a portfolio detection project, not a persistent production SIEM.
@@ -483,35 +483,35 @@ A Java and Spring Boot security-log analysis tool for identifying suspicious aut
 
 ### Learning collections and technical references
 
-### FreeCodeCamp Projects
+#### FreeCodeCamp Projects
 A portfolio collection of 12 backend, API, security and full-stack curriculum projects, including an exercise tracker, file metadata service, issue tracker, message board, personal library, stock price checker and timestamp microservice. The repository also contains a static showcase.
 
 **Stack:** JavaScript, Node.js, Express, APIs and related web technologies.
 
 [Source](https://github.com/Aaqibhafeezkhan/FreeCodeCampProjects) · [Project showcase](https://aaqib-hafeez-khan-in.github.io/FreeCodeCampProjects/)
 
-### Bunch of Clones
+#### Bunch of Clones
 A collection of interface and application-clone exercises built with a modern React/Next.js stack. The README identifies Netflix and YouTube as the implemented examples and lists the other concepts as planned work, so the catalogue does not present all listed clones as completed.
 
 **Stack:** Next.js, TypeScript, Tailwind CSS, Framer Motion.
 
 [Source](https://github.com/Aaqibhafeezkhan/Bunch-of-clones) · [Live site](https://bunch-of-clones.vercel.app/)
 
-### React Redux Starter
+#### React Redux Starter
 A single-page application starter combining React, Redux and TypeScript, with Sass styling, Webpack bundling and Jest/Enzyme testing.
 
 **Stack:** React, Redux, TypeScript, Sass, Webpack, Jest, Enzyme.
 
 [Source](https://github.com/Aaqibhafeezkhan/react-redux-starter)
 
-### React.js Interview Epic
+#### React.js Interview Epic
 A continuously maintained React interview reference covering JavaScript and browser fundamentals, React rendering and hooks, modern React APIs, server components, SSR, TypeScript, performance, accessibility, testing, security and frontend system design.
 
 **Stack:** React, JavaScript, TypeScript, technical documentation.
 
 [Source](https://github.com/Aaqibhafeezkhan/ReactJs-Interview-Epic)
 
-### Spring Boot Interview Epic
+#### Spring Boot Interview Epic
 A version-aware Java and Spring Boot interview knowledge base covering core Java, dependency injection, MVC, data access, transactions, security, testing, observability, messaging, deployment, distributed systems and system design.
 
 **Stack:** Java, Spring Framework, Spring Boot, technical documentation.
@@ -532,7 +532,7 @@ These public projects are owned by the `AAQIB-LOCAL` organisation, not by the pe
 
 ### Personal utilities and local-first applications
 
-### ContactLens
+#### ContactLens
 A browser-based contact lookup tool for CSV and vCard files. It parses common vCard name and telephone fields, handles folded lines, detects common CSV phone-column names, normalizes Indian phone-number formats, checks one or many numbers against a local contact index, identifies ambiguous matches and exports lookup reports as CSV.
 
 **Privacy:** Contact files are processed in the browser; the application has no backend, database or external API.
@@ -541,7 +541,7 @@ A browser-based contact lookup tool for CSV and vCard files. It parses common vC
 
 [Source](https://github.com/AAQIB-LOCAL/ContactLens) · [Live app](https://aaqib-local.github.io/ContactLens/)
 
-### Daywell
+#### Daywell
 A quiet, local-first calendar journal. Each date opens into a long-form writing page, with debounced autosave, previous/next-day navigation and monthly previews of dates that contain entries. Journal data is stored in IndexedDB with a localStorage fallback, and users can export or restore JSON backups. The installable PWA caches its application shell for offline use.
 
 **Privacy and storage:** The app requires no account, server, analytics or cloud sync. Entries remain in the browser profile and device where they were created; users should export backups to move or protect their journal.
@@ -552,14 +552,14 @@ A quiet, local-first calendar journal. Each date opens into a long-form writing 
 
 ### Operations and workforce applications
 
-### Fleet Management
+#### Fleet Management
 A two-part fleet management platform with a Node.js API and a separately served browser UI. The API covers vehicle management, charging sessions and policy operations, with health monitoring and versioned endpoints under `/api/v1`.
 
 **Stack:** Node.js 24, Express, JavaScript.
 
 [Source](https://github.com/AAQIB-LOCAL/fleet-management)
 
-### AWOL Employee Tracker
+#### AWOL Employee Tracker
 An Android attendance application with separate employee and administrator experiences. The documented capabilities include employee clock-in/out, biometric verification, live shift status, attendance history, workforce management, GPS-based workplace proximity checks and offline-first SQLite storage.
 
 **Project status:** The repository documents an incremental production-readiness roadmap covering Android platform modernization, authentication, data synchronization, geofencing reliability, accessibility and release validation. The roadmap should not be read as a claim that these production gates are complete.
@@ -570,7 +570,7 @@ An Android attendance application with separate employee and administrator exper
 
 ### Backend application demonstrations
 
-### BookShelf
+#### BookShelf
 A layered Java web application for managing a book list without adding a web framework or database. JSP pages and Servlets route requests to a plain-Java service layer and an in-memory repository. The application supports adding, searching, editing and deleting books, with input validation, duplicate-ISBN checks and output escaping.
 
 **Data lifecycle:** Books are kept in memory and disappear when the application restarts or is redeployed. A Render deployment is intended only as an ephemeral portfolio demonstration, not as durable book storage.
