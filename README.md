@@ -15,9 +15,9 @@ The projects are presented as working codebases rather than isolated technology 
   </a>
 </p>
 
-## Core 13 repositories
+## Core 15 repositories
 
-These are the **13 designated Core repositories** under the personal GitHub account `Aaqibhafeezkhan`. This is the fixed Core 13 set and is kept separate from other personal projects and organisation-owned projects. The Core count does not include forks or repositories in an organisation.
+These are the **15 designated Core repositories** under the personal GitHub account `Aaqibhafeezkhan`. This is the current Core 15 set and is kept separate from other personal projects and organisation-owned projects. The Core count does not include forks or repositories in an organisation.
 
 | Project | Category | Repository |
 |---|---|---|
@@ -34,8 +34,10 @@ These are the **13 designated Core repositories** under the personal GitHub acco
 | AI Benchmark | AI evaluation | [AI-Benchmark](https://github.com/Aaqibhafeezkhan/AI-Benchmark) |
 | CMS Microfrontend | Frontend architecture | [CMS-Microfrontend](https://github.com/Aaqibhafeezkhan/CMS-Microfrontend) |
 | skillself | Agent skills | [skillself](https://github.com/Aaqibhafeezkhan/skillself) |
+| Curriculum Vitae Forge | Productivity application | [Curriculum-Vitae-Forge](https://github.com/Aaqibhafeezkhan/Curriculum-Vitae-Forge) |
+| SecureAuth | Android security | [SecureAuth](https://github.com/Aaqibhafeezkhan/SecureAuth) |
 
-### Core 13 project details
+### Core 15 project details
 
 #### DeHTML Studio
 
@@ -232,9 +234,27 @@ A collection of 16 practical agent skills for software engineering, covering cod
 
 [Source](https://github.com/Aaqibhafeezkhan/skillself)
 
+#### Curriculum Vitae Forge
+A browser-based resume builder with a drag-and-drop section toolbox, inline editing, 10 section types and six pre-built templates. It also includes version history, a command palette, rule-based text suggestions, undo/redo, JSON import/export, live style controls, auto-save, session restore and keyboard navigation. PDF export and a print stylesheet support sharing the finished resume.
+
+**Stack:** HTML5, JavaScript (ES2022), CSS custom properties, html2pdf.js, localStorage.
+
+[Source](https://github.com/Aaqibhafeezkhan/Curriculum-Vitae-Forge) · [Live app](https://curriculum-vitae-forge.vercel.app/)
+
+#### SecureAuth
+An offline Android authenticator for one TOTP account. It accepts a manually entered Base32 secret and generates six-digit HMAC-SHA1 codes on 30-second time steps. The secret is encrypted with AES-GCM using an Android Keystore key and stored in app-private SharedPreferences. Deleting the account clears the stored ciphertext and deletes the Keystore key. The app has no backend, network access, account sync or cloud storage.
+
+**Security and tests:** JVM tests cover RFC 4226 and RFC 6238 vectors, Base32 normalization and input validation. Instrumented tests cover encrypted-storage lifecycle and detection of modified ciphertext.
+
+**Limitations:** One account is supported; QR and otpauth URI import, biometric gating, backup and recovery are not included. The documented build uses Gradle 6.5, Android Gradle Plugin 4.1.1, Android SDK 30 and Java 8 bytecode.
+
+**Stack:** Java, Android, Gradle, Android Keystore, SharedPreferences.
+
+[Source](https://github.com/Aaqibhafeezkhan/SecureAuth)
+
 ## Other personal-account projects
 
-These projects are also under `Aaqibhafeezkhan`, but they are **not part of the Core 13**. Treat them as the separate personal-project pipeline and possible future Core candidates. They only become Core repositories when explicitly promoted into the Core 13 list.
+These projects are also under `Aaqibhafeezkhan`, but they are **not part of the Core 15**. Treat them as the separate personal-project pipeline and possible future Core candidates. They only become Core repositories when explicitly promoted into the Core 15 list.
 
 | Project | Category | Repository |
 |---|---|---|
@@ -253,11 +273,9 @@ These projects are also under `Aaqibhafeezkhan`, but they are **not part of the 
 | Tactical XI - World Cup | Sports application | [Tactical-XI-World-Cup](https://github.com/Aaqibhafeezkhan/Tactical-XI-World-Cup) |
 | MicrobloggingApp | Full-stack application | [MicrobloggingApp](https://github.com/Aaqibhafeezkhan/MicrobloggingApp) |
 | CoreQA | Community application | [CoreQA](https://github.com/Aaqibhafeezkhan/CoreQA) |
-| SecureAuth | Android security application | [SecureAuth](https://github.com/Aaqibhafeezkhan/SecureAuth) |
 | Invisibility Cloak | Computer vision demo | [invisibility-cloak](https://github.com/Aaqibhafeezkhan/invisibility-cloak) |
 | MyTechAccounts | Personal developer hub | [MyTechAccounts](https://github.com/Aaqibhafeezkhan/MyTechAccounts) |
 | Simple Resume Builder | Productivity application | [SimpleResumeBuilder](https://github.com/Aaqibhafeezkhan/SimpleResumeBuilder) |
-| Curriculum Vitae Forge | Productivity application | [Curriculum-Vitae-Forge](https://github.com/Aaqibhafeezkhan/Curriculum-Vitae-Forge) |
 | LogPulse | Security log analysis | [Log-Pulse](https://github.com/Aaqibhafeezkhan/Log-Pulse) |
 | FreeCodeCamp Projects | Learning collection | [FreeCodeCampProjects](https://github.com/Aaqibhafeezkhan/FreeCodeCampProjects) |
 | Bunch of Clones | Learning collection | [Bunch-of-clones](https://github.com/Aaqibhafeezkhan/Bunch-of-clones) |
@@ -435,13 +453,6 @@ A dependency-light Q&A forum with registration, authentication, questions, repli
 
 [Source](https://github.com/Aaqibhafeezkhan/CoreQA)
 
-#### SecureAuth
-An Android TOTP authenticator that generates six-digit RFC 6238-compatible codes locally. Secrets are encrypted at rest with AES-GCM using a key held by Android Keystore; the project includes local unit tests and explicit account deletion behavior.
-
-**Stack:** Java, Android, Gradle, Android Keystore.
-
-[Source](https://github.com/Aaqibhafeezkhan/SecureAuth)
-
 #### Invisibility Cloak
 A browser-based computer-vision demo that captures a clean background and replaces pixels matching a selected cloak color in a live camera feed. It includes background calibration, HSV range controls, mask smoothing and PNG snapshot export.
 
@@ -462,13 +473,6 @@ A browser-only resume editor with drag-and-drop section ordering, inline editing
 **Stack:** HTML, CSS, JavaScript, localStorage.
 
 [Source](https://github.com/Aaqibhafeezkhan/SimpleResumeBuilder) · [Live app](https://aaqib-hafeez-khan-in.github.io/SimpleResumeBuilder/)
-
-#### Curriculum Vitae Forge
-A framework-free resume builder with drag-and-drop sections, inline editing, multiple templates, undo/redo, JSON import/export, style controls, auto-save and PDF export.
-
-**Stack:** HTML5, CSS, JavaScript, html2pdf.js, localStorage.
-
-[Source](https://github.com/Aaqibhafeezkhan/Curriculum-Vitae-Forge) · [Live app](https://curriculum-vitae-forge.vercel.app/)
 
 ### Security and operations
 
@@ -520,7 +524,7 @@ A version-aware Java and Spring Boot interview knowledge base covering core Java
 
 ## Organisation-owned projects
 
-These public projects are owned by the `AAQIB-LOCAL` organisation, not by the personal GitHub account. They are intentionally kept outside both the Core 13 count and the personal-account candidate list.
+These public projects are owned by the `AAQIB-LOCAL` organisation, not by the personal GitHub account. They are intentionally kept outside both the Core 15 count and the personal-account candidate list.
 
 | Project | Category | Repository |
 |---|---|---|
@@ -610,7 +614,7 @@ Across these projects, the recurring engineering concerns are:
 
 The catalogue separates three ownership tracks:
 
-1. **Core 13:** the fixed set of 13 public repositories owned by `Aaqibhafeezkhan`.
+1. **Core 15:** the current set of 15 public repositories owned by `Aaqibhafeezkhan`.
 2. **Other personal-account projects:** public non-Core repositories under `Aaqibhafeezkhan`; these are possible future Core candidates, not current Core members.
 3. **Organisation-owned projects:** selected public projects under `AAQIB-LOCAL`; these remain separate and are not counted as personal Core repositories.
 
