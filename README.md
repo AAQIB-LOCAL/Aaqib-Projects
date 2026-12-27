@@ -15,9 +15,9 @@ The projects are presented as working codebases rather than isolated technology 
   </a>
 </p>
 
-## Core 13 repositories
+## Core 15 repositories
 
-These are the **13 designated Core repositories** under the personal GitHub account `Aaqibhafeezkhan`. This is the fixed Core 13 set and is kept separate from other personal projects and organisation-owned projects. The Core count does not include forks or repositories in an organisation.
+This expanded Core 15 set contains the original 13 designated repositories plus two promotions from the personal project pipeline: Incident Copilot Dashboard and ForkSync. All 15 are public repositories under the personal GitHub account `Aaqibhafeezkhan`; organisation-owned projects and upstream forks are excluded.
 
 | Project | Category | Repository |
 |---|---|---|
@@ -34,8 +34,10 @@ These are the **13 designated Core repositories** under the personal GitHub acco
 | AI Benchmark | AI evaluation | [AI-Benchmark](https://github.com/Aaqibhafeezkhan/AI-Benchmark) |
 | CMS Microfrontend | Frontend architecture | [CMS-Microfrontend](https://github.com/Aaqibhafeezkhan/CMS-Microfrontend) |
 | skillself | Agent skills | [skillself](https://github.com/Aaqibhafeezkhan/skillself) |
+| Incident Copilot Dashboard | AI-assisted IT operations | [Incident-Copilot-Dashboard](https://github.com/Aaqibhafeezkhan/Incident-Copilot-Dashboard) |
+| ForkSync | Developer workflow automation | [ForkSync](https://github.com/Aaqibhafeezkhan/ForkSync) |
 
-### Core 13 project details
+### Core 15 project details
 
 #### DeHTML Studio
 
@@ -232,13 +234,33 @@ A collection of 16 practical agent skills for software engineering, covering cod
 
 [Source](https://github.com/Aaqibhafeezkhan/skillself)
 
+
+The two latest additions were promoted from the personal project pipeline on 27 December 2026.
+
+#### Incident Copilot Dashboard
+An incident-operations workspace with a searchable incident queue, service-impact context, timelines, runbook retrieval and an AI-assisted investigation flow. It produces structured summaries, root-cause hypotheses, confidence estimates, prioritized actions, supporting evidence and missing-information prompts. An OpenAI-compatible provider can power analysis, with a deterministic fallback when no key is configured.
+
+**Scope:** This is a demonstration MVP using sample incident and runbook data. Status-change requests are not persisted, no production incident systems are connected, and the copilot recommends actions rather than executing remediation. Authentication, authorization, durable storage, tenant isolation, audit logging and production integrations remain outside the current demo scope.
+
+**Stack:** Next.js, TypeScript, Node.js, OpenAI-compatible chat completions, Vitest.
+
+[Source](https://github.com/Aaqibhafeezkhan/Incident-Copilot-Dashboard)
+
+#### ForkSync
+A GitHub fork-maintenance utility that discovers repositories across configured personal and organization scopes and synchronizes eligible default branches with their upstreams. It processes repositories independently with bounded concurrency, reports conflicts and unavailable upstreams separately, and maintains a single manual-attention issue as the queue changes.
+
+**Safety behavior:** ForkSync does not force-push, delete branches, resolve conflicts automatically, change repository settings or log access tokens. A dry run is available before live synchronization.
+
+**Stack:** Python, GitHub REST API, GitHub Actions.
+
+[Source](https://github.com/Aaqibhafeezkhan/ForkSync)
+
 ## Other personal-account projects
 
-These projects are also under `Aaqibhafeezkhan`, but they are **not part of the Core 13**. Treat them as the separate personal-project pipeline and possible future Core candidates. They only become Core repositories when explicitly promoted into the Core 13 list.
+These projects are also under `Aaqibhafeezkhan`, but they are **not part of the Core 15**. Keep them in the personal-project pipeline as possible future Core candidates; they only become Core members when explicitly promoted.
 
 | Project | Category | Repository |
 |---|---|---|
-| Incident Copilot Dashboard | AI-assisted IT operations | [Incident-Copilot-Dashboard](https://github.com/Aaqibhafeezkhan/Incident-Copilot-Dashboard) |
 | Indian Parliament Explorer | Civic data | [IndianParliamentInfographic](https://github.com/Aaqibhafeezkhan/IndianParliamentInfographic) |
 | India Civic Pulse | Civic information | [India-Civic-Pulse](https://github.com/Aaqibhafeezkhan/India-Civic-Pulse) |
 | Pollinations AI Chat Platform | AI application | [Streamlit-Pollination-Chatbot](https://github.com/Aaqibhafeezkhan/Streamlit-Pollination-Chatbot) |
@@ -247,7 +269,6 @@ These projects are also under `Aaqibhafeezkhan`, but they are **not part of the 
 | Clipper | Image utility | [Clipper](https://github.com/Aaqibhafeezkhan/Clipper) |
 | Image Picker | Android library | [Image-picker](https://github.com/Aaqibhafeezkhan/Image-picker) |
 | Privacy Permitter | Browser security utility | [Privacy-Permitter](https://github.com/Aaqibhafeezkhan/Privacy-Permitter) |
-| ForkSync | Developer workflow automation | [ForkSync](https://github.com/Aaqibhafeezkhan/ForkSync) |
 | Script Scheduler | Automation tool | [Script-Scheduler](https://github.com/Aaqibhafeezkhan/Script-Scheduler) |
 | Anti-Doomscroll Journal | Mobile application | [Anti-Doomscroll-SDK](https://github.com/Aaqibhafeezkhan/Anti-Doomscroll-SDK) |
 | Tactical XI - World Cup | Sports application | [Tactical-XI-World-Cup](https://github.com/Aaqibhafeezkhan/Tactical-XI-World-Cup) |
@@ -266,15 +287,6 @@ These projects are also under `Aaqibhafeezkhan`, but they are **not part of the 
 | Spring Boot Interview Epic | Technical reference | [Spring-Boot-Interview-Epic](https://github.com/Aaqibhafeezkhan/Spring-Boot-Interview-Epic) |
 
 ### AI, data and civic technology
-
-#### Incident Copilot Dashboard
-An incident-operations workspace with a searchable incident queue, service-impact context, timelines, runbook retrieval and an AI-assisted investigation flow. It produces structured summaries, root-cause hypotheses, confidence estimates, prioritized actions, supporting evidence and missing-information prompts. An OpenAI-compatible provider can power analysis, with a deterministic fallback when no key is configured.
-
-**Scope:** This is a demonstration MVP using sample incident and runbook data. Status-change requests are not persisted, no production incident systems are connected, and the copilot recommends actions rather than executing remediation. Authentication, authorization, durable storage, tenant isolation, audit logging and production integrations remain outside the current demo scope.
-
-**Stack:** Next.js, TypeScript, Node.js, OpenAI-compatible chat completions, Vitest.
-
-[Source](https://github.com/Aaqibhafeezkhan/Incident-Copilot-Dashboard)
 
 #### Indian Parliament Explorer
 
@@ -364,15 +376,6 @@ A Chrome extension that lists installed extensions and scores their declared per
 **Stack:** JavaScript, Chrome Extensions APIs.
 
 [Source](https://github.com/Aaqibhafeezkhan/Privacy-Permitter)
-
-#### ForkSync
-A GitHub fork-maintenance utility that discovers repositories across configured personal and organization scopes and synchronizes eligible default branches with their upstreams. It processes repositories independently with bounded concurrency, reports conflicts and unavailable upstreams separately, and maintains a single manual-attention issue as the queue changes.
-
-**Safety behavior:** ForkSync does not force-push, delete branches, resolve conflicts automatically, change repository settings or log access tokens. A dry run is available before live synchronization.
-
-**Stack:** Python, GitHub REST API, GitHub Actions.
-
-[Source](https://github.com/Aaqibhafeezkhan/ForkSync)
 
 #### Script Scheduler
 A script scheduling application with a browser UI and backend execution service. It supports shell and batch-script uploads, recurring schedules, execution history, status filtering, cancellation and persistent schedule data.
@@ -610,7 +613,7 @@ Across these projects, the recurring engineering concerns are:
 
 The catalogue separates three ownership tracks:
 
-1. **Core 13:** the fixed set of 13 public repositories owned by `Aaqibhafeezkhan`.
+1. **Core 15:** the 15 designated public repositories owned by `Aaqibhafeezkhan`, comprising the original Core 13 plus two promoted projects.
 2. **Other personal-account projects:** public non-Core repositories under `Aaqibhafeezkhan`; these are possible future Core candidates, not current Core members.
 3. **Organisation-owned projects:** selected public projects under `AAQIB-LOCAL`; these remain separate and are not counted as personal Core repositories.
 
